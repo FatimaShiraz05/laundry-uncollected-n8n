@@ -1,0 +1,20 @@
+order_id,customer,items,ready_date,collected_date,total_rm,paid
+L01,Cust A,Shirts x5,2026-12-04,,15.00,N
+L02,Cust B,Bedsheet x2,2026-12-03,,20.00,N
+L03,Cust C,Curtain x1,2026-11-29,,12.50,Y
+L04,Cust D,Baju kurung x3,2026-11-28,,30.00,N
+L05,Cust E,Comforter x1,2026-11-07,,18.00,y
+L06,Cust F,"Towels, 6 pcs",2026-11-06,,25.00,N
+L07,Cust G,Shirts x2,2026-11-01,2026-11-05,10.00,Y
+L08,Cust H,Jeans x1,2026-12-06,,9.00,N
+L09,Cust I,Shirts x1,2026-12-1,,5.00,N
+L10,Cust J,Shirts x1,2026-02-30,,5.00,N
+L11,Cust K,Shirts x1,2026-12-10,,5.00,N
+L12,Cust L,Shirts x1,2026-11-20,2026-11-19,5.00,N
+L13,Cust M,Carpet x1,2026-11-20,,"1,200.00",N
+L14,Cust N,Shirts x1,2026-11-20,,Infinity,N
+L15,Cust O,Shirts x1,2026-11-20,,NaN,N
+L16,Cust P,Shirts x1,2026-11-20,,,N
+L17,Cust Q,Shirts x1,2026-11-20,,5.00,maybe
+l02,Cust B,Bedsheet x2,2026-12-03,,20.00,N
+L18,Cust R,Shirts x1,2026-11-20,2026-11-31,5.00,N

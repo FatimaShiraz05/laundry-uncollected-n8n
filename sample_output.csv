@@ -1,0 +1,9 @@
+level,order_id,customer,items,ready_date,days_waiting,storage_fee_rm,unpaid_bill_rm,amount_due_rm,message
+FINAL NOTICE,D1001,Customer 01,Shirts x6,2026-11-02,34,27.00,21.00,48.00,"Hi Customer 01, your laundry (order D1001) has waited 34 days since 2026-11-02. This is a final notice: please collect it as soon as possible. Amount to pay at collection: RM 48.00."
+STORAGE FEE,D1003,Customer 03,Comforter x1,2026-11-14,22,15.00,0.00,15.00,"Hi Customer 03, your laundry (order D1003) has been ready since 2026-11-14. A storage fee of RM 15.00 applies so far. Amount to pay at collection: RM 15.00."
+STORAGE FEE,D1004,Customer 04,"Baju kurung x2, tudung x3",2026-11-22,14,7.00,24.50,31.50,"Hi Customer 04, your laundry (order D1004) has been ready since 2026-11-22. A storage fee of RM 7.00 applies so far. Amount to pay at collection: RM 31.50."
+STORAGE FEE,D1006,Customer 06,Towels x8,2026-11-27,9,2.00,12.00,14.00,"Hi Customer 06, your laundry (order D1006) has been ready since 2026-11-27. A storage fee of RM 2.00 applies so far. Amount to pay at collection: RM 14.00."
+REMINDER,D1007,Customer 07,Jeans x3,2026-11-30,6,0.00,0.00,0.00,"Hi Customer 07, your laundry (order D1007) has been ready since 2026-11-30. Please collect it within 7 days of that date to avoid a storage fee."
+REMINDER,D1009,Customer 09,Shirts x4,2026-12-02,4,0.00,14.00,14.00,"Hi Customer 09, your laundry (order D1009) has been ready since 2026-12-02. Please collect it within 7 days of that date to avoid a storage fee. Amount to pay at collection: RM 14.00."
+REMINDER,D1010,Customer 10,Carpet x1,2026-12-03,3,0.00,45.00,45.00,"Hi Customer 10, your laundry (order D1010) has been ready since 2026-12-03. Please collect it within 7 days of that date to avoid a storage fee. Amount to pay at collection: RM 45.00."
+PROBLEM,D1013,,,,,,,,CSV line 14: bad ready_date '2026-12-5' (use YYYY-MM-DD)
