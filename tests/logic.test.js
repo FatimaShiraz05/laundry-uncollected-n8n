@@ -86,7 +86,9 @@ test("the n8n workflow file contains this code and runs like the Code node", asy
   assert.deepEqual(names, ["Every day 8:00", "Read orders.csv", "Find uncollected orders", "Make CSV", "Save report"]);
   for (let i = 0; i < names.length - 1; i++) assert.equal(wf.connections[names[i]].main[0][0].node, names[i + 1]);
   const code = wf.nodes[2].parameters.jsCode;
-  assert.equal(code, fs.readFileSync(path.join(ROOT, "src", "core.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src", "n8n_entry.js"), "utf8"));
+  // Git on Windows may check files out with CRLF line endings, so compare with LF only.
+  const lf = (s) => s.replace(/\r\n/g, "\n");
+  assert.equal(lf(code), lf(fs.readFileSync(path.join(ROOT, "src", "core.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src", "n8n_entry.js"), "utf8")));
   // Run the node's code the way n8n does: inside an async function, with this.helpers and $now.
   const ctx = { Buffer, $now: { setZone: () => ({ toISODate: () => "2026-12-06" }) } };
   vm.createContext(ctx);
